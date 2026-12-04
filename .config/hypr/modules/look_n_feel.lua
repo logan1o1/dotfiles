@@ -40,8 +40,8 @@ hl.config(
                         new_status = "master",
                 },
                 misc       = {
-                        force_default_wallpaper = -1,
-                        disable_hyprland_logo   = false, -- If true disables the random hyprland logo / anime girl background. :(
+                        force_default_wallpaper = 0,
+                        disable_hyprland_logo   = true, -- If true disables the random hyprland logo / anime girl background. :(
                 },
                 xwayland   = { force_zero_scaling = true },
         }

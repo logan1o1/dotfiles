@@ -11,28 +11,18 @@ $directory\
 $git_branch\
 $git_status\
 [](fg:block2_bg bg:block3_bg)\
-$nodejs\
-$bun\
+$c\
+$zig\
 $rust\
 $golang\
-$php\
-$c\
-$cpp\
-$docker_context\
+$lua\
 $cmake\
-$container\
-$elixir\
 $ruby\
-$gleam\
-$gradle\
+$python\
+$nodejs\
 $java\
 $kotlin\
-$lua\
-$python\
-$solidity\
-$hostname\
-$zig\
-$dotnet\
+$cpp\
 $elixir\
 [](fg:block3_bg bg:block4_bg)\
 \n$character"""
@@ -88,16 +78,6 @@ symbol = ""
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
 
-[php]
-symbol = ""
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
-[bun]
-symbol = " "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
 [c]
 symbol = " "
 style = "bg:block3_bg"
@@ -113,38 +93,8 @@ symbol = " "
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
 
-[container]
-symbol = " "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
-[docker_context]
-symbol = " "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
-[dotnet]
-symbol = " "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
 [elixir]
 symbol = " "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
-[gleam]
-symbol = " "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
-[gradle]
-symbol = " "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
-[hostname]
-ssh_symbol = " "
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
 
@@ -170,11 +120,6 @@ format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
 
 [ruby]
 symbol = " "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
-[solidity]
-symbol = " "
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
 

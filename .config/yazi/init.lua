@@ -5,6 +5,7 @@ require("bunny"):setup({
     { key = "m",                  path = "~/Music",                        desc = "Music"        },
     { key = "b",                  path = "~/Books",                        desc = "Books"        },
     { key = "d",                  path = "~/Downloads",                    desc = "Downloads"    },
+    { key = "P",                  path = "~/Pictures",                     desc = "Pictures"    },
     { key = "p",                  path = "~/projects/",                    desc = "Projects"     },
     { key = "w",                  path = "~/wallpapers/",                  desc = "Wallpapers"   },
     { key = "M",                  path = "~/Videos/movies/",               desc = "Movies"       },

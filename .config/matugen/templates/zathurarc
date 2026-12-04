@@ -11,21 +11,20 @@ set inputbar-fg "{{colors.on_tertiary_container.default.hex}}"
 set highlight-color "{{colors.primary_container.default.hex}}"
 set highlight-active-color "{{colors.primary.default.hex}}"
 
-# Window settings
-set smooth-scroll "true"
-set show-scrollbar "true"
-set font "Iosevka NF"
-# set window-height 1029
-# set window-width 973
+# Settings
 set selection-clipboard clipboard
-set database "sqlite"
+set font "Iosevka NF"
 set adjust-open "best-fit"
 set scroll-page-aware "true"
-set scroll-full-overlap 0.01
-set scroll-step 100
-set pages-per-row 1
 set render-loading "false"
+set scroll-full-overlap 0.01
+set pages-per-row 1
 set scroll-step 50
+set smooth-scroll "true"
+set show-scrollbar "true"
+
+# Database
+set database "sqlite"
 
 # Keymaps
 map K zoom in
