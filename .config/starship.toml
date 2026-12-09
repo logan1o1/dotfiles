@@ -11,18 +11,15 @@ $directory\
 $git_branch\
 $git_status\
 [](fg:block2_bg bg:block3_bg)\
-$c\
-$zig\
 $rust\
 $golang\
-$lua\
 $cmake\
 $ruby\
-$python\
-$nodejs\
 $java\
 $kotlin\
-$cpp\
+$lua\
+$python\
+$zig\
 $elixir\
 [](fg:block3_bg bg:block4_bg)\
 \n$character"""
@@ -63,8 +60,18 @@ format = '[[ $symbol $branch ](fg:accent bg:block2_bg)]($style)'
 style = "bg:block2_bg"
 format = '[[($all_status$ahead_behind )](fg:accent bg:block2_bg)]($style)'
 
-[nodejs]
-symbol = ""
+[c]
+symbol = " "
+style = "bg:block3_bg"
+format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
+
+[cpp]
+symbol = " "
+style = "bg:block3_bg"
+format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
+
+[cmake]
+symbol = " "
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
 
@@ -78,18 +85,18 @@ symbol = ""
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
 
-[c]
-symbol = " "
+[odin]
+symbol = "󰟢 "
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
 
-[cpp]
-symbol = " "
+[lua]
+symbol = " "
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
 
-[cmake]
-symbol = " "
+[nodejs]
+symbol = ""
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
 
@@ -108,11 +115,6 @@ symbol = " "
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
 
-[lua]
-symbol = " "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
 [python]
 symbol = " "
 style = "bg:block3_bg"
@@ -128,22 +130,7 @@ symbol = " "
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
 
-[meson]
-symbol = "󰔷 "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
-[nix_shell]
-symbol = " "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
 [ocaml]
 symbol = " "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
-[odin]
-symbol = "󰟢 "
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'

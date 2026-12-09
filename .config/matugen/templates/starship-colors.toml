@@ -11,28 +11,15 @@ $directory\
 $git_branch\
 $git_status\
 [](fg:block2_bg bg:block3_bg)\
-$nodejs\
-$bun\
 $rust\
 $golang\
-$php\
-$c\
-$cpp\
-$docker_context\
 $cmake\
-$container\
-$elixir\
 $ruby\
-$gleam\
-$gradle\
 $java\
 $kotlin\
 $lua\
 $python\
-$solidity\
-$hostname\
 $zig\
-$dotnet\
 $elixir\
 [](fg:block3_bg bg:block4_bg)\
 \n$character"""
@@ -73,31 +60,6 @@ format = '[[ $symbol $branch ](fg:accent bg:block2_bg)]($style)'
 style = "bg:block2_bg"
 format = '[[($all_status$ahead_behind )](fg:accent bg:block2_bg)]($style)'
 
-[nodejs]
-symbol = ""
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
-[rust]
-symbol = ""
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
-[golang]
-symbol = ""
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
-[php]
-symbol = ""
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
-[bun]
-symbol = " "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
 [c]
 symbol = " "
 style = "bg:block3_bg"
@@ -113,38 +75,33 @@ symbol = " "
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
 
-[container]
-symbol = " "
+[rust]
+symbol = ""
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
 
-[docker_context]
-symbol = " "
+[golang]
+symbol = ""
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
 
-[dotnet]
-symbol = " "
+[odin]
+symbol = "󰟢 "
+style = "bg:block3_bg"
+format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
+
+[lua]
+symbol = " "
+style = "bg:block3_bg"
+format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
+
+[nodejs]
+symbol = ""
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
 
 [elixir]
 symbol = " "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
-[gleam]
-symbol = " "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
-[gradle]
-symbol = " "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
-[hostname]
-ssh_symbol = " "
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
 
@@ -158,11 +115,6 @@ symbol = " "
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
 
-[lua]
-symbol = " "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
 [python]
 symbol = " "
 style = "bg:block3_bg"
@@ -173,32 +125,12 @@ symbol = " "
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
 
-[solidity]
-symbol = " "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
 [zig]
 symbol = " "
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
 
-[meson]
-symbol = "󰔷 "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
-[nix_shell]
-symbol = " "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
 [ocaml]
 symbol = " "
-style = "bg:block3_bg"
-format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
-
-[odin]
-symbol = "󰟢 "
 style = "bg:block3_bg"
 format = '[[ $symbol ($version) ](fg:accent bg:block3_bg)]($style)'
